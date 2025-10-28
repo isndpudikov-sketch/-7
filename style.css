@@ -1,0 +1,70 @@
+body {
+    background-color: lightgray;
+}
+
+h1 {
+    color: white;
+    background-color: gray;
+    font-size: 32px;
+    padding-left: 20px;
+    max-width: 800px;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+h2 {
+    color: white;
+    background-color: darkgray;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+p {
+    color: white;
+    background-color: dimgray;
+    font-size: 18px;
+    margin-top: 10px;
+    max-width: 800px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li::before {
+    content: "•";
+    color: orange;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+ul li {
+    color: black;
+}
+
+input, textarea, select {
+    background-color: lightgray;
+    border: 1px solid orange;
+}
+
+label {
+    color: white;
+}
+
+textarea {
+    background-color: lightgray;
+}
+
+button {
+    background-color: lightgray;
+    padding: 10px 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+form {
+    max-width: 500px;
+}

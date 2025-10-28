@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 10px;
+    background-image: url('images/12345.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+}
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            padding: 15px 30px;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            background: #667eea;
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 10px;
+        }
+
+        nav a {
+            display: block;
+            padding: 8px 15px;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 3px;
+            text-decoration: none;
+            color: #333;
+            text-align: center;
+        }
+
+        nav a:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .absolute-menu {
+            position: absolute;
+            top: 80px;
+            right: 30px;
+            background: white;
+            padding: 10px;
+            border-radius: 50px;
+            z-index: 5;
+        }
+
+        .absolute-menu ul {
+            list-style: none;
+        }
+
+        .absolute-menu li {
+            margin: 5px 0;
+        }
+
+        main {
+            margin-top: 80px;
+            padding: 30px;
+            position: relative;
+        }
+
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+        }
+
+        .absolute-content {
+            position: absolute;
+            width: 150px;
+            padding: 15px;
+            background: #74b9ff;
+            color: white;
+        }
+
+        .abs-1 {
+            top: 50px;
+            right: 50px;
+        }
+
+        .abs-2 {
+            top: 100px;
+            right: 100px;
+            background: #fd79a8;
+        }
+
+        .fixed-content {
+            position: fixed;
+            bottom: 100px;
+            right: 100px;
+            background: #55efc4;
+            padding: 15px;
+            color: white;
+        }
+
+        .z-container {
+            position: relative;
+            height: 200px;
+            margin: 20px 0;
+        }
+
+        .z-box {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .z-1 {
+            background: #ff7675;
+            top: 20px;
+            left: 20px;
+            z-index: 1;
+        }
+
+        .z-2 {
+            background: #74b9ff;
+            top: 40px;
+            left: 40px;
+            z-index: 2;
+        }
+
+        .z-3 {
+            background: #55efc4;
+            top: 60px;
+            left: 60px;
+            z-index: 3;
+        }
+
+        .fixed-corner {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #e74c3c;
+            color: white;
+            padding: 15px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <div class="logo"></div>
+            <span>Новости</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Информация</a></li>
+                <li><a href="#">Услуги</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="absolute-menu">
+        <ul>
+            <li>Пункт 1</li>
+            <li>_______</li>
+            <li>Пункт 2</li>
+            <li>_______</li>
+            <li>Пункт 3</li>
+        </ul>
+    </div>
+
+    <main>
+        <section>
+            <h1>Секция по футболу</h1>
+            <p>по пляжному</p>
+            
+            <div class="absolute-content abs-1">Абсолютное позиционирование</div>
+            <div class="absolute-content abs-2">Абсолютное позиционирование</div>
+            <div class="fixed-content">Фиксированное позиционирование</div>
+        </section>
+
+        <section>
+            <h2>Новый фильм</h2>
+            
+            <div class="z-container">
+                <div class="z-box z-1">Zorro 1</div>
+                <div class="z-box z-2">Zorro 2</div>
+                <div class="z-box z-3">Zorro 3</div>
+            </div>
+        </section>
+        <section>
+            <h2>Тут должен был быть контент</h2>
+            <p>Отсутствующий контент</p>
+        </section>
+    </main>
+
+    <div class="fixed-corner">
+        >>Бесплатные 5 тыс.руб<<
+    </div>
+
+    <footer>
+        <p>Контактная информация</p>
+        <p>Телефон: +7 (800) 555-35-35</p>
+        <p>Email: ya.russkii@yandex.ru</p>
+    </footer>
+</body>
+</html>
